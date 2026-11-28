@@ -25,7 +25,7 @@ My work spans **AI/ML, computer vision, full-stack development, and cybersecurit
 - 🎓 **BE — CSE (AI & ML)** | Expected 2027
 - 🧠 Exploring applied AI, machine learning, and computer vision
 - 🛠️ Building end-to-end applications with Python and modern web technologies
-- 🤝 AI Club Coordinator — **Avinya**
+- 🤝 AI Club Head — **Avinya**
 - 📍 Bengaluru, Karnataka, India
 
 > **My approach:** Build with curiosity. Engineer with care. Keep learning through real projects.
