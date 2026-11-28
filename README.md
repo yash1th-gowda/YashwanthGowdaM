@@ -105,7 +105,6 @@ That experience has strengthened how I approach teamwork: communicate clearly, t
   <img height="165" src="https://github-readme-stats.vercel.app/api?username=yash1th-gowda&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
   <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash1th-gowda&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages"/>
   <br/>
-  <img src="https://streak-stats.demolab.com?user=yash1th-gowda&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
 </div>
 
 ---
